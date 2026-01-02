@@ -14,9 +14,7 @@ public class RangePrinter {
         int end = Math.max(first, second);
 
         for (int i = start + 1; i < end; i++) {
-    if (i % 2 != 0) {
-        System.out.println(i);
-    }
+        System.out.println("MAIN VERSION");
 }
 
 
